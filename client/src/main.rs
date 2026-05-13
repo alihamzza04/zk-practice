@@ -33,7 +33,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 
     // 3. Serialize instruction data
     let args = ClaimArgs { proof, nullifier };
-    let mut data = borsh::to_vec(&"claim").unwrap(); // Anchor uses the function name as discriminator by default in v0.29+    args.serialize(&mut data)?;
+    let mut data = borsh::to_vec(&"claim").unwrap(); // Anchor uses the function name as discriminator by default in v0.29+
+    args.serialize(&mut data)?;
 
     // 4. Build transaction
     let accounts = vec![

@@ -1,7 +1,23 @@
-.anchor
-.DS_Store
-target
+```
+# Compiled and build artifacts
+target/
 **/*.rs.bk
-node_modules
-test-ledger
-.yarn
+
+# Dependencies
+Cargo.lock
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```

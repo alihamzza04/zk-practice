@@ -12,6 +12,10 @@ pub mod zk_practice {
         msg!("Greetings from: {:?}", ctx.program_id);
         Ok(())
     }
+
+    pub fn claim(ctx: Context<Claim>, proof: Vec<[u8; 32]>, nullifier: [u8; 32]) -> Result<()> {
+        instructions::handle_claim(ctx, proof, nullifier)
+    }
 }
 
 #[derive(Accounts)]
