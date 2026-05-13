@@ -42,7 +42,7 @@ pub struct Claim<'info> {
     pub config: Account<'info, ClaimConfig>,
     #[account(mut)]
     pub nullifier_registry: Account<'info, NullifierRegistry>,
-    pub leaf_ AccountInfo<'info>,
+    pub leaf_data: AccountInfo<'info>,
 }
 
 #[error_code]
